@@ -1,13 +1,34 @@
-# 💫 About Me:
-Hello, I'm Tomáš Svoboda
+# Hi, I'm Tomáš Svoboda
 
-👨‍💻 I am a student of Computer Science at [FAV ZČU](https://www.fav.zcu.cz/cs/).  
-🌱 Currently, I am learning Python, C#, C++  
-📫 My Contacts: [Linktree](https://linktr.ee/t0mmys)
+Computer Science student at [FAV ZČU](https://www.fav.zcu.cz/cs/) in Plzeň and SAP Developer at Aimtec, where I work on applications for SAP BTP (CAP, Fiori) and S/4HANA.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+- 🛠️ I work mainly in **C++, Python and TypeScript**
+- 🎨 At university I focus on computer graphics and real-time rendering (OpenGL)
+- 🤖 I use AI tools in my workflow and build them into my apps
+- 🌐 In my free time I build my own web apps and websites for clients
+- 🏃 Away from the keyboard: running, cycling and football
 
-[![](https://visitcount.itsvg.in/api?id=T0mmyS13&icon=0&color=0)](https://visitcount.itsvg.in)
+## Projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Project | What it is | Built with |
+| :--- | :--- | :--- |
+| [EliteCoach](https://elite-coach-theta.vercel.app/) | Endurance training planner connected to Intervals.icu | React, TypeScript, FastAPI, PostgreSQL |
+| [Okruhy](https://okruhy-plzen.vercel.app/) | Running and cycling loop planner for the Plzeň region, with GPX export | React, TypeScript, Leaflet |
+| [FoodSwipe](https://foodswipe-pi.vercel.app/) | Restaurant picker for Plzeň, solo or in a group | Next.js, TypeScript, PostgreSQL |
+| [Navařeno](https://navareno.vercel.app/) | Recipe app that can read recipes from a photo | Next.js, PostgreSQL, AI |
+| [Krajinka](https://github.com/T0mmyS13/svbd-digital-showcase/tree/main/Krajinka) | 3D terrain renderer (🥈 2nd place, KIV/ZPG) | C#, OpenTK, OpenGL |
+| [DroneWar](https://github.com/T0mmyS13/svbd-digital-showcase/tree/main/drone-war) | Ballistics simulation (🥇 1st place, KIV/UPG) | C#, Avalonia, SkiaSharp |
+| [BigNum](https://github.com/T0mmyS13/svbd-digital-showcase/tree/main/c-bignum-calculator) | Arbitrary-precision calculator | ANSI C |
+
+## Tech stack
+
+**Languages:** C++, Python, TypeScript, C#, C  
+**Web:** React, Next.js, FastAPI, PostgreSQL  
+**SAP:** BTP, CAP, Fiori, S/4HANA  
+**Graphics:** OpenGL, OpenTK
+
+## Contact
+
+[Portfolio](https://www.svbd.digital/) · [LinkedIn](https://www.linkedin.com/in/-tomas-svoboda/) · [tomas@svbd.digital](mailto:tomas@svbd.digital)
+
+Czech (native) · English (advanced) · German (basic)
