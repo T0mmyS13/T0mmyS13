@@ -1,4 +1,4 @@
-# Hi, I'm Tomáš Svoboda
+![Tomáš Svoboda, SAP Developer at Aimtec and Computer Science student](./header.svg)
 
 Computer Science student at [FAV ZČU](https://www.fav.zcu.cz/cs/) in Plzeň and SAP Developer at Aimtec, where I work on applications for SAP BTP (CAP, Fiori) and S/4HANA.
 
